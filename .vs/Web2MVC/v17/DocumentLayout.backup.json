@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|c:\\users\\nihat\\onedrive\\desktop\\cff\\web2mvc\\web2mvc\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFC761ED-A3A4-4826-95A3-CE18460DBB7A}|Web2MVC\\Web2MVC.csproj|solutionrelative:web2mvc\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Web2MVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Web2MVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T22:38:40.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AboutController.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Controllers\\AboutController.cs",
+              "RelativeDocumentMoniker": "Web2MVC\\Controllers\\AboutController.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Controllers\\AboutController.cs",
+              "RelativeToolTip": "Web2MVC\\Controllers\\AboutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T22:08:24.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web2MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Web2MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAlwFkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T22:07:58.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web2MVC\\Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "Web2MVC\\Views\\About\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:57:30Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web2MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web2MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHIAAAAAFlUZdh4jwHkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T21:53:56.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Web2MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Web2MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:52:36.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Program.cs",
+              "RelativeDocumentMoniker": "Web2MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\nihat\\OneDrive\\Desktop\\CFF\\Web2MVC\\Web2MVC\\Program.cs",
+              "RelativeToolTip": "Web2MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T21:51:41.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
